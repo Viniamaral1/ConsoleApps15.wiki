@@ -38,15 +38,20 @@ The game must contain the following basic general features
 
 # Game Use Case Diagram (20 Marks)
 *This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
+![classn diagram](https://user-images.githubusercontent.com/91599001/171262091-3d2674a9-69d1-4cd7-b3df-33f126420068.jpg)
+
 # Use Case Descriptions (20 Marks)
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
 # Game Class Diagram (10 marks)
 *Game Class and Controllers: This must be reverse engineered after coding is completed*
+<img width="788" alt="diagram" src="https://user-images.githubusercontent.com/91599001/171262177-8c6b0a55-963b-41f2-9287-2d1354fa6f34.png">
+
 # Game Class Diagram (10 marks)
 *Sprites Inheritance: This must be reverse engineered after coding is completed*
 # Game Testing
 ## Example Finished Game
-![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
+<img width="729" alt="completed" src="https://user-images.githubusercontent.com/91599001/171261951-c2ba2fb9-1bbd-4dd4-ba73-c165bc499742.png">
+
 ## Screen Shots (16 Marks)
 *At least 4 screen shots Game start, middle and ending (win and lose)*
 ## Game Walkthrough (46 Marks awarded in Testing)
